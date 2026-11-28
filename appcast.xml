@@ -1,2 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Lektor</title></channel></rss>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Lektor</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sat, 28 Nov 2026 00:39:52 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/mats-voss/lektor-releases/releases/download/v0.1.0/Lektor-0.1.0.dmg" length="12512358" type="application/octet-stream" sparkle:edSignature="vBu/iZExrCrctbg01wD5Byxi7L2UaV2NJ4E9K1AqJlbUjA4ZVGvzs11VcKF9Irydqz2XbZR9z44e/ghGTi7fBw=="/>
+        </item>
+    </channel>
+</rss>
